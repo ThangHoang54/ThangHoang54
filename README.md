@@ -35,47 +35,21 @@ Hi, I'm Hoang Minh Thang, a motivated software engineering student at RMIT Vietn
 
 ## 🛠️ &nbsp;Main Key Projects
 
-| Project | Description | Stack |
+| Project | Description | Role |
 |---|---|---|
-| [**TicTacToang**](https://tictactoang.vercel.app/) `May 2026` |  A high-performance, modern web platform designed to bring the classic game of Tic-Tac-Toe into the digital era. (Group project) | ![](https://skillicons.dev/icons?i=react,tailwind,js,nodejs,express,jest,mongodb) |
-| [**FlexiFile**](https://flexifile.vercel.app) `Oct 2025` | Free web app for converting files across document, image, audio & video formats - quickly and securely | ![](https://skillicons.dev/icons?i=react,tailwind,js,py,fastapi,docker) |
-| [**ByteMaestro**](https://bytemaestro.netlify.app) `Jul 2025` | In-browser code editor supporting 5 languages with syntax highlighting, auto-indentation & smooth UX | ![](https://skillicons.dev/icons?i=html,css,js) |
-| [**Movie Ticket Reservation System**](https://github.com/ThangHoang54/movie-ticket-reservation-system) `Feb 2025` | COSC2440 Further Programming - full ticket reservation system lab project | ![](https://skillicons.dev/icons?i=java,mysql) |
+| [**TicTacToang**](https://tictactoang.vercel.app/) `May 2026` |  A high-performance, modern web platform designed to bring the classic game of Tic-Tac-Toe into the digital era. (Group project) | Backend Specialties |
+| [**FlexiFile**](https://flexifile.vercel.app) `Oct 2025` | Free web app for converting files across document, image, audio & video formats - quickly and securely | Fullstack dev |
+| [**WinNews**](winnews-time.vercel.app) `Dec 2025` | Modern smart newspaper agent web app | Fullstack dev |
 
-## 🤖 &nbsp;Artificial Intelligence
-
-| Project | Description | Stack |
-|---|---|---|
-| [**A\*-Pathfinding-CarloConnect**](https://github.com/ThangHoang54/astar-pathfinding-carloconnect) `Dec 2025` | COSC3066 - Pathfinding with A* and Monte Carlo Tree Search | ![](https://skillicons.dev/icons?i=python) |
-| [**Predator-Prey AI Simulation**](https://github.com/ThangHoang54/predator-prey-ai-simulation) `Nov 2025` | COSC3066 - Steering behaviours and finite state machines | ![](https://skillicons.dev/icons?i=python) |
-| [**Multi-Address Drone Delivery**](https://github.com/ThangHoang54/multidrop-drone-astar) `Aug 2024` | COSC2968 - Classical AI with A* for multi-drop drone routing | ![](https://skillicons.dev/icons?i=python) |
-
-## 🔥 &nbsp;Other Notable Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [**ResumDex**](resume-dex.vercel.app) `Jan 2026` | Serverless AI-powered ATS & resume analyzer | ![](https://skillicons.dev/icons?i=react,tailwind,js,ts) |
-| [**WinNews**](winnews-time.vercel.app) `Dec 2025` | Modern smart newspaper agent web app | ![](https://skillicons.dev/icons?i=react,tailwind,ts) |
-| [**AutoSudoku**](https://github.com/ThangHoang54/auto-sudoku) `May 2025` | Group project: AI-based Sudoku solver for Algorithms & Analysis | ![](https://skillicons.dev/icons?i=java) |
-| [**Rental Property Management v2**](https://github.com/RMIT-Vietnam-Teaching/further-programming-assignment-2-build-a-backend-sg-group8) `Jan 2025` | Group backend project for property management system | ![](https://skillicons.dev/icons?i=java,postgres,supabase) |
 
 ## ✨ &nbsp;Tech Stack
 
-<div align="center">
-
-![](https://skillicons.dev/icons?i=git,github,vscode,idea,pycharm,webstorm,html,css,js,ts,react,vite,tailwindcss,nextjs,c,cpp,java,python,fastapi,nodejs,express,mysql,postgres,mongodb,supabase,jest,docker,vercel&perline=12)
-
-</div>
-
-## 📫 &nbsp;Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-ThangHoang54-181717?style=for-the-badge&logo=github)](https://github.com/ThangHoang54)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-thanghoangm54-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/thanghoangm54)
-[![Discord](https://img.shields.io/badge/Discord-Message_Me-5865F2?style=for-the-badge&logo=discord)](https://discordapp.com/users/1268384490850357298)
-
-</div>
+<p align="center">
+  <img
+    src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,idea,pycharm,webstorm,html,css,js,ts,react,vite,tailwindcss,c,cpp,java,python,nodejs,express,mysql,postgres,mongodb,supabase,fastapi,nextjs,nestjs,jest,docker,vercel"
+    alt="Technology stack"
+  />
+</p>
 
 ## 🐍 &nbsp;Contribution Snake
 
